@@ -28,8 +28,6 @@ FILES=(
   "skills/anti-slop-writing/SKILL.md"
   "skills/anti-slop-writing/LICENSE"
   "plugins/ste-lint-guard.ts"
-  "guidelines/instruction-authoring.md"
-  "guidelines/ste-writing-local-deviations.md"
 )
 
 MODE="install"

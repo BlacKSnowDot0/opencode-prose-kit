@@ -10,6 +10,46 @@ Two prose skills, one plugin, and one instruction sentence for OpenCode. Ready t
 
 Idempotent, safe to re-run, prints every action it takes. No restart needed.
 
+## Install with an agent
+
+Copy one of these into a session on the target machine. Both are written to the agent.
+Both install into `~/.config/opencode`, which affects every project on that machine.
+
+**Install or repair**
+
+```
+Install the OpenCode prose kit from https://github.com/BlacKSnowDot0/opencode-prose-kit
+
+Complete every step yourself by running the commands directly. Do not ask me to run
+anything.
+
+1. Clone the repo to /tmp/opencode-prose-kit, or run `git -C /tmp/opencode-prose-kit
+   pull` if it is already there.
+2. Run /tmp/opencode-prose-kit/install.sh
+3. Run /tmp/opencode-prose-kit/install.sh --check. If it does not print "clean", run
+   install.sh again and re-check.
+4. Report what was installed, what was skipped, and every warning the installer printed.
+
+Do not edit files in the kit or under ~/.config/opencode to make the install fit. If
+something outside the kit blocks it, say what in your report.
+```
+
+**Remove**
+
+```
+Remove the OpenCode prose kit.
+
+Complete every step yourself by running the commands directly. Do not ask me to run
+anything.
+
+1. Clone https://github.com/BlacKSnowDot0/opencode-prose-kit to /tmp/opencode-prose-kit
+   if it is not already there.
+2. Run /tmp/opencode-prose-kit/install.sh --uninstall
+3. Report what was removed.
+
+Do not delete anything else under ~/.config/opencode.
+```
+
 ## What it installs
 
 | Path | What |
@@ -38,4 +78,4 @@ OpenCode 2 for the plugin; on v1 it is skipped with a warning. Python 3 for the 
 
 `skills/ste-writing` is CC0 1.0, from [mdlamar/ASD-STE100](https://github.com/mdlamar/ASD-STE100).
 `skills/anti-slop-writing` is MIT, from [MariusAure/anti-slop-writing](https://github.com/MariusAure/anti-slop-writing).
-Local modifications to both are recorded in `guidelines/ste-writing-local-deviations.md`.
+Both are vendored with local modifications.
